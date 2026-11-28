@@ -12,7 +12,7 @@ export function SecretReveal({ agent, rotated, onDone }: { agent: NewAgentToken;
   // Claw V2: mcp.servers.<name>; a token agent turns OAuth off and sends its secret as a header instead
   const config = JSON.stringify(
     {
-      $schema: "https://claw.ai/config.json",
+      $schema: "https://claw.sc/config.json",
       mcp: { servers: { bellhop: { type: "remote", url, oauth: false, headers: { Authorization: `Bearer ${agent.token}` } } } },
     },
     null,

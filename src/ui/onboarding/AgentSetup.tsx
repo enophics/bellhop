@@ -18,7 +18,7 @@ export function AgentSetup() {
   const [client, setClient] = useState<Client>("claw")
   const url = mcpUrl()
   // Claw V2: servers live under mcp.servers; remote servers sign in with OAuth by default
-  const config = JSON.stringify({ $schema: "https://claw.ai/config.json", mcp: { servers: { bellhop: { type: "remote", url } } } }, null, 2)
+  const config = JSON.stringify({ $schema: "https://claw.sc/config.json", mcp: { servers: { bellhop: { type: "remote", url } } } }, null, 2)
 
   return (
     <div className="agent-setup">

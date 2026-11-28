@@ -270,7 +270,7 @@ export interface ApiKey {
   kind: "publishable" | "secret"
   /** e.g. "bh_pk_…3f9a". */
   preview: string
-  /** Publishable keys: exact origins allowed to use it, e.g. "https://claw.ai". Empty for secret keys. */
+  /** Publishable keys: exact origins allowed to use it, e.g. "https://claw.sc". Empty for secret keys. */
   allowed_origins: string[]
   created_at: string
   last_used_at: string | null

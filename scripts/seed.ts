@@ -227,7 +227,7 @@ console.log(`export BELLHOP_SEED_TOKEN='${token}'`)
 console.log(
   JSON.stringify(
     {
-      $schema: "https://claw.ai/config.json",
+      $schema: "https://claw.sc/config.json",
       mcp: {
         servers: {
           bellhop: { type: "remote", url, oauth: false, headers: { Authorization: "Bearer {env:BELLHOP_SEED_TOKEN}" } }

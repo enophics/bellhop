@@ -129,7 +129,7 @@ Then run `/mcps` in Claw, select `bellhop` and sign in. To use a token agent ins
 
 ```jsonc
 {
-  "$schema": "https://claw.ai/config.json",
+  "$schema": "https://claw.sc/config.json",
   "mcp": {
     "servers": {
       "bellhop": {
